@@ -28,3 +28,16 @@ export const DRAWN_SPEC: DeviceSpec = {
   height: 620,
   screen: { x: 12, y: 12, width: 276, height: 596, radius: 36 },
 };
+
+/** The drawn frame's camera island, relative to the top-left of the screen (frame units). */
+export const DRAWN_ISLAND = { top: 12, width: 84, height: 24 };
+
+/**
+ * Status-bar geometry in cqw (1 % of the screen width), derived from the island: the time and the
+ * icons sit on the island's vertical centre line, each centred in the space beside it.
+ */
+const toCqw = (units: number) => Math.round((units / DRAWN_SPEC.screen.width) * 100 * 100) / 100;
+export const STATUS_BAR = {
+  centerY: toCqw(DRAWN_ISLAND.top + DRAWN_ISLAND.height / 2),
+  sideWidth: toCqw((DRAWN_SPEC.screen.width - DRAWN_ISLAND.width) / 2),
+};

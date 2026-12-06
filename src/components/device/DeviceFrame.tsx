@@ -2,7 +2,7 @@ import { existsSync } from "node:fs";
 import path from "node:path";
 import Image from "next/image";
 import type { CSSProperties, ReactNode } from "react";
-import { APPLE_BEZEL_FILE, APPLE_BEZEL_SRC, APPLE_SPEC, DRAWN_SPEC, type DeviceSpec } from "./specs";
+import { APPLE_BEZEL_FILE, APPLE_BEZEL_SRC, APPLE_SPEC, DRAWN_ISLAND, DRAWN_SPEC, type DeviceSpec } from "./specs";
 
 export type DeviceVariant = "apple" | "drawn";
 
@@ -117,7 +117,7 @@ function DrawnBezel({ spec }: { spec: DeviceSpec }) {
         d={`${rr(3, 0, w - 6, h, body)}${rr(s.x + 0.75, s.y + 0.75, s.width - 1.5, s.height - 1.5, s.radius - 0.75)}`}
       />
       <path d={rr(3.5, 0.5, w - 7, h - 1, body)} fill="none" stroke="#3a4157" strokeWidth={1} />
-      <rect x={w / 2 - 42} y={s.y + 12} width={84} height={24} rx={12} fill="#000" />
+      <rect x={w / 2 - DRAWN_ISLAND.width / 2} y={s.y + DRAWN_ISLAND.top} width={DRAWN_ISLAND.width} height={DRAWN_ISLAND.height} rx={DRAWN_ISLAND.height / 2} fill="#000" />
     </svg>
   );
 }

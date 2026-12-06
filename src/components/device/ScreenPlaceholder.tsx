@@ -1,13 +1,24 @@
 import Image from "next/image";
 import type { ReactNode } from "react";
+import { STATUS_BAR } from "./specs";
 
 /** Full status bar: time, signal, Wi-Fi, battery. Sizes follow the screen container (cqw). */
 function StatusBar({ time, tone }: { time: string; tone: "dark" | "light" }) {
   const c = tone === "dark" ? "#0a1a3a" : "#ffffff";
   return (
-    <div className="absolute inset-x-0 top-0 flex items-center justify-between px-[9cqw] pt-[3.4cqw] text-[3.6cqw] font-semibold leading-none" style={{ color: c }}>
-      <span className="tabular-nums">{time}</span>
-      <span className="flex items-center gap-[1.6cqw]" aria-hidden="true">
+    <div
+      className="absolute inset-x-0 text-[3.6cqw] font-semibold leading-none"
+      style={{ color: c, top: `${STATUS_BAR.centerY}cqw` }}
+    >
+      {/* Both sides are centred on the island's centre line and within the space beside it. */}
+      <span className="absolute left-0 flex -translate-y-1/2 justify-center tabular-nums" style={{ width: `${STATUS_BAR.sideWidth}cqw` }}>
+        {time}
+      </span>
+      <span
+        className="absolute right-0 flex -translate-y-1/2 items-center justify-center gap-[1.6cqw]"
+        style={{ width: `${STATUS_BAR.sideWidth}cqw` }}
+        aria-hidden="true"
+      >
         {/* signal: four ascending bars, all filled */}
         <svg viewBox="0 0 18 12" className="h-[3.1cqw] w-auto" fill={c}>
           <rect x="0" y="8" width="3" height="4" rx="0.8" />
