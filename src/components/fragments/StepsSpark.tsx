@@ -8,9 +8,9 @@ export function StepsSpark({
   className = "",
 }: {
   values: number[];
-  /** Accessible description, e.g. "Steps by hour, 2 140 in total". */
+  /** Accessible description, e.g. "Steps by hour, 9 235 in total". */
   label: string;
-  /** Printed beside the line, e.g. "2 140 steps". */
+  /** Printed beside the line, e.g. "9 235 steps". */
   valueLabel?: string;
   width?: number;
   height?: number;

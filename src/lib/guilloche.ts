@@ -4,7 +4,7 @@
 // DATA -> SHAPE MAPPING
 //   shiftHours     -> lobe count of the blue structure strand (6 lobes at 0 h ... 12 at 14 h);
 //                     the teal strand and the inner mesh derive their lobes from it
-//   steps          -> amplitude (pen offset) of the blue strand: a lazy day (2 140 steps) draws a
+//   steps          -> amplitude (pen offset) of the blue strand: a quiet 2 000-step day draws a
 //                     tight, calm rosette; a 12 000-step day swings wide and spiky
 //   workoutMinutes -> amplitude and line count of the teal strand (0 min: one calm line,
 //                     60+ min: three wide lines)
@@ -31,10 +31,10 @@ export const MAX_POINTS_PER_STRAND = 1500;
 /** The sample day's date: Tuesday 1 December 2026 (the story is "A Tuesday, through Warren"). */
 export const SAMPLE_DATE = "2026-12-01";
 
-/** The sample day used across the site: 10.5 h shift, 2 140 steps, 6 890 Ft takeaway. */
+/** The sample day used across the site: 10.5 h shift, 9 235 steps, 6 890 Ft takeaway. */
 export const SAMPLE_DAY: DayData = {
   shiftHours: 10.5,
-  steps: 2140,
+  steps: 9235,
   workoutMinutes: 0,
   spendHuf: 6890,
 };
@@ -191,7 +191,7 @@ export function generateRosette(day: DayData, options: { size?: number } = {}): 
 // DATA -> SHAPE MAPPING (engraving)
 //   shiftHours     -> petal count of the blue web (19 at 0 h ... 31 at 14 h); a long shift fills the
 //                     rim with more, finer petals. The teal web and the rim braid derive from it
-//   steps          -> sweep of each petal (share of a turn it travels): a lazy day (2 140 steps) draws
+//   steps          -> sweep of each petal (share of a turn it travels): a quiet 2 000-step day draws
 //                     long, slow sweeps (about 0.7 of a turn); a 12 000-step day short, sharp ones (0.48)
 //   spendHuf       -> density: rotated stamps of the blue web (3 at 0 Ft ... 6 at 20 000 Ft)
 //   workoutMinutes -> the teal web: stamps (2 ... 4) and how far it reaches out (0.6 ... 0.8 of the rim)
@@ -408,7 +408,7 @@ export function generateBand(day: DayData, options: { width?: number; height?: n
   };
 }
 
-/** Serial in the form "Nº 2026·12·01 — A 002140" (steps, zero-padded to 6 digits). */
+/** Serial in the form "Nº 2026·12·01 — A 009235" (steps, zero-padded to 6 digits). */
 export function serialFor(isoDate: string, day: DayData): string {
   const [y = "0000", m = "00", d = "00"] = isoDate.slice(0, 10).split("-");
   const n = String(Math.round(clamp(day.steps, 0, 999999))).padStart(6, "0");

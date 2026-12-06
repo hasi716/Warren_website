@@ -55,7 +55,7 @@ export const shellEn: ShellDict = {
     demo: "Try the demo",
   },
   noscript: { demo: "The demo needs JavaScript to run. Turn it on for this page and reload, or read how Warren works on the home page." },
-  microtext: "WARREN · 10.5 H SHIFT · 2 140 STEPS · 6 890 FT ·",
+  microtext: "WARREN · 10.5 H SHIFT · 9 235 STEPS · 6 890 FT ·",
   footer: {
     tagline: "Reads the day behind the receipt.",
     product: "Product",

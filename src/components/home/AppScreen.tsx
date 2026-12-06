@@ -37,8 +37,8 @@ export const LIVE_STORY_SCREENS: Partial<Record<ScreenState, ScreenShot>> = {
   nudge: liveScreen("chat-fit", "11:38", 1954),
 };
 
-/** Hourly steps for the sample day (07:00 ... 22:00), 2 140 in total. Synthetic. */
-export const SAMPLE_HOURLY_STEPS = [180, 260, 40, 60, 30, 120, 210, 90, 40, 60, 140, 520, 230, 90, 50, 20];
+/** Hourly steps for the sample day (07:00 ... 22:00), 9 235 in total: on your feet through the shift, quiet after. Synthetic. */
+export const SAMPLE_HOURLY_STEPS = [420, 760, 690, 720, 650, 610, 840, 700, 640, 680, 590, 560, 610, 300, 280, 185];
 
 /** Id of the hero rosette's base paths; small rosettes on the page stamp from it. */
 export const SAMPLE_ROSETTE_ID = "warren-sample-rosette";

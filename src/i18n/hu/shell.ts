@@ -21,7 +21,7 @@ export const shellHu = {
     demo: "Próbáld ki a demót",
   },
   noscript: { demo: "A demó futtatásához JavaScript kell. Kapcsold be ezen az oldalon, majd töltsd újra, vagy olvasd el a főoldalon, hogyan működik a Warren." },
-  microtext: "WARREN · 10,5 Ó MŰSZAK · 2 140 LÉPÉS · 6 890 FT ·",
+  microtext: "WARREN · 10,5 Ó MŰSZAK · 9 235 LÉPÉS · 6 890 FT ·",
   footer: {
     tagline: "A nyugta mögötti napot is látja.",
     product: "Termék",

@@ -87,7 +87,7 @@ describe("guilloche", () => {
   });
 
   it("formats the serial", () => {
-    expect(serialFor("2026-12-04", SAMPLE_DAY)).toBe("Nº 2026·12·04 — A 002140");
+    expect(serialFor("2026-12-04", SAMPLE_DAY)).toBe("Nº 2026·12·04 — A 009235");
   });
 
   describe("engraving", () => {

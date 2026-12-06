@@ -1,5 +1,5 @@
 // Home page strings. Owned by the web-motion agent.
-// All figures are synthetic demo values for one sample day (10.5 h shift, 2 140 steps, 6 890 Ft takeaway).
+// All figures are synthetic demo values for one sample day (10.5 h shift, 9 235 steps, 6 890 Ft takeaway).
 // Numbers are formatted in code (lib/format) where they are computed; fixed figures are written with a
 // thin space (U+202F) between digit groups and a no-break space before "Ft".
 
@@ -132,7 +132,7 @@ export const homeEn: HomeDict = {
     shift: "Shift",
     shiftValue: "10.5 h",
     steps: "Steps",
-    stepsValue: "2 140",
+    stepsValue: "9 235",
     spent: "Spent",
     spentValue: "6 890 Ft",
     patternTitle: "Today’s pattern",
@@ -154,7 +154,7 @@ export const homeEn: HomeDict = {
     ],
     receiptTotal: "Total",
     nudgeTitle: "Warren noticed",
-    nudgeBody: "Long, low-step days cost you about 18 400 Ft a month in takeaway.",
+    nudgeBody: "Long shift days cost you about 18 400 Ft a month in takeaway.",
     nudgeSaving: "−18 400 Ft / mo",
     nudgeBasket: "Sunday prep basket",
     nudgeStores: [
@@ -180,8 +180,8 @@ export const homeEn: HomeDict = {
       },
       {
         time: "18:30",
-        title: "A quiet day on your feet",
-        body: "Your health app logged 2 140 steps and no workout. That’s context, not a judgement.",
+        title: "On your feet all day",
+        body: "Your health app logged 9 235 steps, most of them at work, and no workout. That’s context, not a judgement.",
       },
       {
         time: "19:45",
@@ -190,15 +190,15 @@ export const homeEn: HomeDict = {
       },
       {
         title: "The pattern, and a way out",
-        body: "Long, low-step days cost you about 18 400 Ft a month in takeaway. Sunday prep could save most of it, and Warren shows where that basket is cheapest.",
+        body: "Long shift days cost you about 18 400 Ft a month in takeaway. Sunday prep could save most of it, and Warren shows where that basket is cheapest.",
       },
     ],
     shiftCard: { label: "Shift from 08:00 to 18:30", range: "08:00–18:30 · 10 h 30 min", heading: "Calendar" },
-    stepsCard: { heading: "Steps", label: "Steps by hour, 2 140 in total", value: "2 140 steps" },
+    stepsCard: { heading: "Steps", label: "Steps by hour, 9 235 in total", value: "9 235 steps" },
     receiptCard: { store: "Takeaway order", date: "1 Dec · 19:45", totalLabel: "Total" },
     nudgeCard: {
-      title: "Long, low-step days cost more",
-      body: "On days like this you order takeaway. Sunday prep could save most of it.",
+      title: "Long shifts cost more",
+      body: "After days like this you order takeaway. Sunday prep could save most of it.",
       saving: "−18 400 Ft / month",
     },
   },
@@ -225,11 +225,11 @@ export const homeEn: HomeDict = {
         { name: "Alma 1 kg", amount: 549 },
       ],
     },
-    health: { title: "Health link", body: "Steps and workouts from Health Connect or Apple Health.", label: "Steps by hour on a sample day", value: "2 140 steps" },
+    health: { title: "Health link", body: "Steps and workouts from Health Connect or Apple Health.", label: "Steps by hour on a sample day", value: "9 235 steps" },
     patterns: {
       title: "Patterns, not categories",
-      body: "On long, low-step days, takeaway spending runs higher.",
-      longDays: "Long, low-step days",
+      body: "On long shift days, takeaway spending runs higher.",
+      longDays: "Long shift days",
       otherDays: "Other days",
       label: "Average takeaway spend per day",
     },
