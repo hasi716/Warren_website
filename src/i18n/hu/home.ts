@@ -4,12 +4,12 @@ import type { HomeDict } from "../en/home";
 
 export const homeHu = {
   meta: {
-    title: "Warren: minden nap mintát hagy",
+    title: "Warren: minden nap nyomot hagy",
     description:
       "A Warren összeköti a blokkjaidat a napoddal (lépések, műszak, edzés), és megmutatja, hol olcsóbb ugyanaz a kosár. Próbáld ki a böngésződben, regisztráció nélkül.",
   },
   hero: {
-    titleLead: "Minden nap mintát hagy.",
+    titleLead: "Minden nap nyomot hagy.",
     titleMark: "A Warren kiolvassa.",
     sub: "A Warren összeköti a blokkjaidat a napoddal (lépések, műszak, edzés), és megmutatja, hol olcsóbb ugyanaz a kosár.",
     cta: "Próbáld ki",
