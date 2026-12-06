@@ -112,7 +112,9 @@ function DrawnBezel({ spec }: { spec: DeviceSpec }) {
       <path
         fillRule="evenodd"
         fill="#10131f"
-        d={`${rr(3, 0, w - 6, h, body)}${rr(s.x, s.y, s.width, s.height, s.radius)}`}
+        // The cut-out is 0.75 units smaller than the screen slot, so the body overlaps the slot's edge and
+        // no anti-aliased sliver of the slot background can show between bezel and screen.
+        d={`${rr(3, 0, w - 6, h, body)}${rr(s.x + 0.75, s.y + 0.75, s.width - 1.5, s.height - 1.5, s.radius - 0.75)}`}
       />
       <path d={rr(3.5, 0.5, w - 7, h - 1, body)} fill="none" stroke="#3a4157" strokeWidth={1} />
       <rect x={w / 2 - 42} y={s.y + 12} width={84} height={24} rx={12} fill="#000" />

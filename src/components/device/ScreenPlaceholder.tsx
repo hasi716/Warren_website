@@ -52,13 +52,14 @@ export function ScreenPlaceholder({
 }) {
   return (
     <div className="relative size-full" style={{ background }}>
-      <StatusBar time={time} tone={tone} />
       {screenshot ? (
         <div className="absolute inset-x-[10cqw] top-[22cqw] bottom-[10cqw] overflow-hidden rounded-[6cqw] border border-white/60">
           <Image src={screenshot.src} alt={screenshot.alt} width={screenshot.width} height={screenshot.height} className="size-full object-cover object-top" sizes="240px" />
         </div>
       ) : null}
       {children}
+      {/* Status bar and home indicator paint last, so they sit on top of a full-screen screenshot. */}
+      <StatusBar time={time} tone={tone} />
       <div aria-hidden="true" className="absolute bottom-[2.4cqw] left-1/2 h-[1.2cqw] w-[34cqw] -translate-x-1/2 rounded-full" style={{ background: tone === "dark" ? "#0a1a3a" : "#fff", opacity: 0.85 }} />
     </div>
   );
