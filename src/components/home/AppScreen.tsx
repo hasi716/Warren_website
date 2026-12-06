@@ -7,7 +7,18 @@ import { SAMPLE_DAY } from "@/lib/guilloche";
 
 export type ScreenState = "today" | "shift" | "steps" | "receipt" | "nudge";
 
-export type ScreenShot = { src: string; alt: string; width: number; height: number };
+/** A real app screenshot. `background` fills the screen while it loads (the screenshot's own ground colour). */
+export type ScreenShot = { src: string; alt: string; width: number; height: number; background?: string };
+
+/** The live app's home screen (Android build, 2026-12-06), status bar blanked. Shown on the hero phone; the
+ * DeviceFrame's label describes it, so the image itself is decorative (alt=""). */
+export const LIVE_HOME_SCREEN: ScreenShot = {
+  src: "/screens/warren-home-android.webp",
+  alt: "",
+  width: 905,
+  height: 2000,
+  background: "#0a1020",
+};
 
 /** Hourly steps for the sample day (07:00 ... 22:00), 2 140 in total. Synthetic. */
 export const SAMPLE_HOURLY_STEPS = [180, 260, 40, 60, 30, 120, 210, 90, 40, 60, 140, 520, 230, 90, 50, 20];
@@ -20,11 +31,21 @@ export const SAMPLE_ROSETTE_ID = "warren-sample-rosette";
  * container units (cqw = 1 % of the screen width), so it scales with the device.
  * Pass `screenshot` to replace the synthetic UI with a real app screenshot (same status-bar frame).
  */
-export function AppScreen({ state, t, screenshot }: { state: ScreenState; t: HomeDict["screens"]; screenshot?: ScreenShot }) {
+export function AppScreen({
+  state,
+  t,
+  screenshot,
+  priority = false,
+}: {
+  state: ScreenState;
+  t: HomeDict["screens"];
+  screenshot?: ScreenShot;
+  priority?: boolean;
+}) {
   if (screenshot) {
     return (
-      <div className="relative size-full bg-paper-tint">
-        <Image src={screenshot.src} alt={screenshot.alt} fill sizes="(max-width: 768px) 60vw, 280px" className="object-cover object-top" />
+      <div className="relative size-full" style={{ backgroundColor: screenshot.background }}>
+        <Image src={screenshot.src} alt={screenshot.alt} fill priority={priority} sizes="(max-width: 1024px) 60vw, 280px" className="object-cover object-top" />
       </div>
     );
   }

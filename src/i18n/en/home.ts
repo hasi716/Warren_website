@@ -121,9 +121,9 @@ export const homeEn: HomeDict = {
     reassurance: "No sign-up. Runs in your browser.",
     chipSteps: "2 140 steps",
     chipSaving: "−18 400 Ft / mo",
-    note: "Sample day. Synthetic demo data.",
+    note: "Phone: the Warren app on Android. Chips: a synthetic sample day.",
     deviceLabel:
-      "Warren’s Today screen for a sample day: a 10.5-hour shift, 2 140 steps and 6 890 Ft spent, with a nudge that could save about 18 400 Ft a month. Demo data.",
+      "Screenshot of Warren’s home screen on Android: today’s pattern card with an Open Warren Chat button, summaries for imports, calendar, health and finance, and quick actions.",
   },
   screens: {
     demo: "Demo",

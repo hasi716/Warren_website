@@ -17,9 +17,9 @@ export const homeHu = {
     reassurance: "Regisztráció nélkül, a böngésződben fut.",
     chipSteps: "2 140 lépés",
     chipSaving: "−18 400 Ft / hó",
-    note: "Mintanap, szintetikus demóadatok.",
+    note: "A telefonon: a Warren app Androidon. A címkék: szintetikus mintanap.",
     deviceLabel:
-      "A Warren Ma képernyője egy mintanapról: 10,5 órás műszak, 2 140 lépés, 6 890 Ft költés, és egy javaslat, amivel havonta kb. 18 400 Ft spórolható. Demóadatok.",
+      "Képernyőkép a Warren Android-appjának kezdőképernyőjéről: a mai minta kártyája az Open Warren Chat gombbal, összesítők a beolvasásokról, a naptárról, az egészségről és a pénzügyekről, valamint gyorsműveletek.",
   },
   screens: {
     demo: "Demó",

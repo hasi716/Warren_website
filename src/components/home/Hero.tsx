@@ -63,7 +63,7 @@ export function Hero({ locale, t, microtext, screenshot }: { locale: Locale; t: 
               className="pointer-events-none absolute left-1/2 top-1/2 size-[var(--ros)] max-w-none -translate-x-1/2 -translate-y-1/2"
             />
             <DeviceFrame priority height="var(--phone-h)" label={h.deviceLabel} sizes="(max-width: 1024px) 50vw, 280px">
-              <AppScreen state="today" t={t.screens} screenshot={screenshot} />
+              <AppScreen state="today" t={t.screens} screenshot={screenshot} priority />
             </DeviceFrame>
 
             {/* From xl the chips stand right of the phone (never on it); below xl they follow the rosette. */}
