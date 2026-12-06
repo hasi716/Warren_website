@@ -19,7 +19,7 @@ export const homeHu = {
     chipSaving: "−18 400 Ft / hó",
     note: "A telefonon: a Warren app Androidon. A címkék: szintetikus mintanap.",
     deviceLabel:
-      "Képernyőkép a Warren Android-appjának kezdőképernyőjéről: a mai dátum, a következő naptári esemény és szabad sáv, a Scan receipt és az Ask Warren gomb, valamint költési és egészségügyi összesítők.",
+      "Képernyőkép a Warren Android-appjának Finance képernyőjéről: a heti összes költés, napi költésbontás, adatforrások és követés, valamint a legutóbbi tranzakciók.",
   },
   screens: {
     demo: "Demó",

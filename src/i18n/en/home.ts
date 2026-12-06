@@ -123,7 +123,7 @@ export const homeEn: HomeDict = {
     chipSaving: "−18 400 Ft / mo",
     note: "Phone: the Warren app on Android. Chips: a synthetic sample day.",
     deviceLabel:
-      "Screenshot of Warren’s home screen on Android: today’s date, the next calendar event and free window, Scan receipt and Ask Warren buttons, and spending and health summaries.",
+      "Screenshot of Warren’s Finance screen on Android: total spending for the week, a daily spending breakdown, data sources and tracking, and recent transactions.",
   },
   screens: {
     demo: "Demo",

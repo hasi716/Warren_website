@@ -21,19 +21,20 @@ export type ScreenShot = {
 
 /** Live Android screenshots (2026-12-06), status bar blanked; an iPhone-style one is drawn over it. The
  * DeviceFrame's label describes the phone, so the images themselves are decorative (alt=""). */
-function liveScreen(name: string, time: string): ScreenShot {
-  return { src: `/screens/warren-${name}.webp`, alt: "", width: 905, height: 2000, background: "#ffffff", tone: "dark", time };
+function liveScreen(name: string, time: string, height = 2000): ScreenShot {
+  return { src: `/screens/warren-${name}.webp`, alt: "", width: 905, height, background: "#ffffff", tone: "dark", time };
 }
 
-/** Hero phone: the home screen. */
-export const LIVE_HOME_SCREEN = liveScreen("home", "11:37");
+/** Hero phone: the Finance screen. The payer's name in the one transaction is blurred (a real third party). */
+export const LIVE_HERO_SCREEN = liveScreen("finance", "11:38");
 
 /** Story phone, one live screen per beat. */
 export const LIVE_STORY_SCREENS: Partial<Record<ScreenState, ScreenShot>> = {
   shift: liveScreen("calendar", "11:38"),
   steps: liveScreen("health", "11:38"),
   receipt: liveScreen("import", "11:38"),
-  nudge: liveScreen("chat", "11:38"),
+  // Cropped to the screen's exact aspect, the input bar lifted clear of the home indicator, so nothing clips.
+  nudge: liveScreen("chat-fit", "11:38", 1954),
 };
 
 /** Hourly steps for the sample day (07:00 ... 22:00), 2 140 in total. Synthetic. */

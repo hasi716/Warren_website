@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { Bento } from "@/components/home/Bento";
 import { Download } from "@/components/home/Download";
 import { Faq } from "@/components/home/Faq";
-import { LIVE_HOME_SCREEN, LIVE_STORY_SCREENS } from "@/components/home/AppScreen";
+import { LIVE_HERO_SCREEN, LIVE_STORY_SCREENS } from "@/components/home/AppScreen";
 import { Hero } from "@/components/home/Hero";
 import { HowItWorks } from "@/components/home/HowItWorks";
 import { PrivacyBand } from "@/components/home/PrivacyBand";
@@ -57,7 +57,7 @@ export default async function HomePage({ params }: Props) {
       {/* Runs during parsing, before first paint: enables motion's hidden starting states (see lib/motion.ts). */}
       <script dangerouslySetInnerHTML={{ __html: MOTION_READY_SCRIPT }} />
       <MotionProvider>
-        <Hero locale={locale} t={t} microtext={shell.microtext} screenshot={LIVE_HOME_SCREEN} />
+        <Hero locale={locale} t={t} microtext={shell.microtext} screenshot={LIVE_HERO_SCREEN} />
         <WorksWith t={t.worksWith} />
         {/* Microtext rules divide the paper and tint sections, the way security print rules a margin. */}
         <MicrotextRule text={ruleText(shell.microtext, 1)} />
