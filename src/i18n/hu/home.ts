@@ -15,9 +15,9 @@ export const homeHu = {
     cta: "Próbáld ki",
     download: "Letöltés",
     reassurance: "Regisztráció nélkül, a böngésződben fut.",
-    chipSteps: "2 140 lépés",
-    chipSaving: "−18 400 Ft / hó",
-    note: "A telefonon: a Warren app Androidon. A címkék: szintetikus mintanap.",
+    chipSteps: "9 235 lépés / nap",
+    chipSaving: "0 HUF költés, nov. 23–29.",
+    note: "A telefonon és a címkéken: a Warren app Androidon.",
     deviceLabel:
       "Képernyőkép a Warren Android-appjának Finance képernyőjéről: a heti összes költés, napi költésbontás, adatforrások és követés, valamint a legutóbbi tranzakciók.",
   },

@@ -119,9 +119,9 @@ export const homeEn: HomeDict = {
     cta: "Try the demo",
     download: "Download",
     reassurance: "No sign-up. Runs in your browser.",
-    chipSteps: "2 140 steps",
-    chipSaving: "−18 400 Ft / mo",
-    note: "Phone: the Warren app on Android. Chips: a synthetic sample day.",
+    chipSteps: "9 235 steps / day",
+    chipSaving: "0 HUF spent, 23–29 Nov",
+    note: "Phone and chips: the Warren app on Android.",
     deviceLabel:
       "Screenshot of Warren’s Finance screen on Android: total spending for the week, a daily spending breakdown, data sources and tracking, and recent transactions.",
   },
