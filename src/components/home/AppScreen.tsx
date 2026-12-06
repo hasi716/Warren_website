@@ -7,19 +7,33 @@ import { SAMPLE_DAY } from "@/lib/guilloche";
 
 export type ScreenState = "today" | "shift" | "steps" | "receipt" | "nudge";
 
-/** A real app screenshot. `background` fills the screen while it loads (the screenshot's own ground colour). */
-export type ScreenShot = { src: string; alt: string; width: number; height: number; background?: string; time?: string };
+/** A real app screenshot. `background` fills the screen while it loads (the screenshot's own ground colour);
+ * `tone` is the colour of the drawn status bar and home bar: "dark" ink on light screens. */
+export type ScreenShot = {
+  src: string;
+  alt: string;
+  width: number;
+  height: number;
+  background?: string;
+  time?: string;
+  tone?: "dark" | "light";
+};
 
-/** The live app's home screen (Android build, 2026-12-06), status bar blanked. Shown on the hero phone; the
- * DeviceFrame's label describes it, so the image itself is decorative (alt=""). */
-export const LIVE_HOME_SCREEN: ScreenShot = {
-  src: "/screens/warren-home-android.webp",
-  alt: "",
-  width: 905,
-  height: 2000,
-  background: "#0a1020",
-  // iPhone-style status bar drawn over the blanked Android one; the time the screenshot was taken.
-  time: "8:26",
+/** Live Android screenshots (2026-12-06), status bar blanked; an iPhone-style one is drawn over it. The
+ * DeviceFrame's label describes the phone, so the images themselves are decorative (alt=""). */
+function liveScreen(name: string, time: string): ScreenShot {
+  return { src: `/screens/warren-${name}.webp`, alt: "", width: 905, height: 2000, background: "#ffffff", tone: "dark", time };
+}
+
+/** Hero phone: the home screen. */
+export const LIVE_HOME_SCREEN = liveScreen("home", "11:37");
+
+/** Story phone, one live screen per beat. */
+export const LIVE_STORY_SCREENS: Partial<Record<ScreenState, ScreenShot>> = {
+  shift: liveScreen("calendar", "11:38"),
+  steps: liveScreen("health", "11:38"),
+  receipt: liveScreen("import", "11:38"),
+  nudge: liveScreen("chat", "11:38"),
 };
 
 /** Hourly steps for the sample day (07:00 ... 22:00), 2 140 in total. Synthetic. */
@@ -46,7 +60,7 @@ export function AppScreen({
 }) {
   if (screenshot) {
     return (
-      <ScreenPlaceholder background={screenshot.background} tone="light" time={screenshot.time}>
+      <ScreenPlaceholder background={screenshot.background} tone={screenshot.tone ?? "light"} time={screenshot.time}>
         <Image src={screenshot.src} alt={screenshot.alt} fill priority={priority} sizes="(max-width: 1024px) 60vw, 280px" className="object-cover object-top" />
       </ScreenPlaceholder>
     );

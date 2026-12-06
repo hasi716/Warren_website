@@ -123,7 +123,7 @@ export const homeEn: HomeDict = {
     chipSaving: "−18 400 Ft / mo",
     note: "Phone: the Warren app on Android. Chips: a synthetic sample day.",
     deviceLabel:
-      "Screenshot of Warren’s home screen on Android: today’s pattern card with an Open Warren Chat button, summaries for imports, calendar, health and finance, and quick actions.",
+      "Screenshot of Warren’s home screen on Android: today’s date, the next calendar event and free window, Scan receipt and Ask Warren buttons, and spending and health summaries.",
   },
   screens: {
     demo: "Demo",
@@ -170,8 +170,8 @@ export const homeEn: HomeDict = {
     title: "A Tuesday, through Warren",
     sub: "Four moments from one ordinary day. Scroll, and watch the pattern take shape.",
     progressLabel: "Moments of the day",
-    note: "Sample day. Synthetic demo data.",
-    deviceLabel: "Warren app screens for each moment of the day: calendar, steps, receipt and Warren’s insight. Demo data.",
+    note: "Phone: the Warren app on Android. Story: a synthetic sample day.",
+    deviceLabel: "Screenshots of the Warren app on Android, one for each moment of the day: calendar, health, receipt and statement import, and Warren Chat.",
     beats: [
       {
         time: "08:00–18:30",

@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { Bento } from "@/components/home/Bento";
 import { Download } from "@/components/home/Download";
 import { Faq } from "@/components/home/Faq";
-import { LIVE_HOME_SCREEN } from "@/components/home/AppScreen";
+import { LIVE_HOME_SCREEN, LIVE_STORY_SCREENS } from "@/components/home/AppScreen";
 import { Hero } from "@/components/home/Hero";
 import { HowItWorks } from "@/components/home/HowItWorks";
 import { PrivacyBand } from "@/components/home/PrivacyBand";
@@ -61,7 +61,7 @@ export default async function HomePage({ params }: Props) {
         <WorksWith t={t.worksWith} />
         {/* Microtext rules divide the paper and tint sections, the way security print rules a margin. */}
         <MicrotextRule text={ruleText(shell.microtext, 1)} />
-        <Story t={t} />
+        <Story t={t} screenshots={LIVE_STORY_SCREENS} />
         <MicrotextRule text={ruleText(shell.microtext, 2)} />
         <HowItWorks t={t.how} />
         <MicrotextRule text={ruleText(shell.microtext, 3)} />

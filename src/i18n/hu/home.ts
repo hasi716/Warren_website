@@ -19,7 +19,7 @@ export const homeHu = {
     chipSaving: "−18 400 Ft / hó",
     note: "A telefonon: a Warren app Androidon. A címkék: szintetikus mintanap.",
     deviceLabel:
-      "Képernyőkép a Warren Android-appjának kezdőképernyőjéről: a mai minta kártyája az Open Warren Chat gombbal, összesítők a beolvasásokról, a naptárról, az egészségről és a pénzügyekről, valamint gyorsműveletek.",
+      "Képernyőkép a Warren Android-appjának kezdőképernyőjéről: a mai dátum, a következő naptári esemény és szabad sáv, a Scan receipt és az Ask Warren gomb, valamint költési és egészségügyi összesítők.",
   },
   screens: {
     demo: "Demó",
@@ -66,8 +66,8 @@ export const homeHu = {
     title: "Egy kedd, a Warren szemével",
     sub: "Egy átlagos nap négy pillanata. Görgess, és nézd, ahogy kirajzolódik a minta.",
     progressLabel: "A nap pillanatai",
-    note: "Mintanap, szintetikus demóadatok.",
-    deviceLabel: "A Warren képernyői a nap minden pillanatához: naptár, lépések, blokk és a Warren javaslata. Demóadatok.",
+    note: "A telefonon: a Warren app Androidon. A történet: szintetikus mintanap.",
+    deviceLabel: "Képernyőképek a Warren Android-appjából a nap minden pillanatához: naptár, egészség, blokk- és kivonatbeolvasás, valamint a Warren Chat.",
     beats: [
       {
         time: "08:00–18:30",
